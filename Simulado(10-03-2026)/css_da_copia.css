@@ -1,0 +1,60 @@
+/*DIV CABEÇALHO*/
+
+    /*div topo (assine...)*/
+.cabecalho1{
+    padding: 5px;
+    display: flex;
+    font-size: 15px;
+    justify-content: flex-start;
+    align-content: center;
+    gap: 30px;
+}
+.div_assine{
+    background-color: red;
+}
+
+    /*div (correio.img)*/
+.cabecalho2{
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+.div_dataEmail{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+.div_redes{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+/*COR TEXTO*/
+
+/*DIV IMAGEM DO CARRO E ADJACENTES*/
+.geral{
+    display: flex;
+    justify-content: flex-start;
+    align-content: center;
+}
+    
+    /*div carro*/
+
+
+    /*div texto embaixo do carro*/
+.div_textoDoCarro{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background-color: red;
+    font-size: 10px;
+}
+
+    /*div imagens do lado do carro*/
+.div_imagensDoLado{
+    display: flex;
+    justify-content: flex-start;
+    align-content: center;
+}
